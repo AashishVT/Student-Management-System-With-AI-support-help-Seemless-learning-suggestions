@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 215 20% 65%;
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+  }
+
+  .dark {
+    --border: 217 33% 16%;
+    --input: 217 33% 16%;
+    --ring: 215 20% 65%;
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+  }
+}

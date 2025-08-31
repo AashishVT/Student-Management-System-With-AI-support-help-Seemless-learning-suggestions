@@ -1,0 +1,33 @@
+{
+  "name": "at-student-suite",
+  "version": "1.0.0",
+  "description": "A comprehensive student management dashboard with AI learning assistant",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run frontend:dev\" \"npm run server:dev\"",
+    "frontend:dev": "cd frontend && npm run dev",
+    "server:dev": "cd server && npm run dev",
+    "build": "npm run frontend:build && npm run server:build",
+    "frontend:build": "cd frontend && npm run build",
+    "server:build": "cd server && npm run build",
+    "server:start": "cd server && npm start",
+    "test": "npm run frontend:test && npm run server:test",
+    "frontend:test": "cd frontend && npm test",
+    "server:test": "cd server && npm test",
+    "lint": "npm run frontend:lint && npm run server:lint",
+    "frontend:lint": "cd frontend && npm run lint",
+    "server:lint": "cd server && npm run lint",
+    "seed": "cd server && npm run seed",
+    "install:all": "npm install && cd frontend && npm install && cd ../server && npm install",
+    "e2e": "cd frontend && npm run e2e"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "tsx": "^4.20.5",
+    "vite": "^7.1.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
